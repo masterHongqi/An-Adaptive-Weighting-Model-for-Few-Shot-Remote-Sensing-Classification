@@ -1,0 +1,1 @@
+# An-Adaptive-Weighting-Model-for-Few-Shot-Remote-Sensing-Classification
